@@ -30,6 +30,10 @@ All compression takes place locally on your device. Files are not uploaded to ex
 
 ---
 
+## Support
+Im always open for help, join my discord!
+https://discord.gg/SB3AUSYJYN
+
 **Squeeze - Compress locally.**
 
 <img width="760" height="1008" alt="Untitled-1" src="https://github.com/user-attachments/assets/b5a85ab2-4ff3-4c93-b442-132e374c2e3b" />
