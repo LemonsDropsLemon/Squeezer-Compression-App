@@ -2,7 +2,7 @@
 Well its a local desktop compression app :]
 
 Download
-https://github.com/LemonsDropsLemon/Squeezer-Compression-App/releases/tag/1.0.0v
+https://github.com/LemonsDropsLemon/Squeezer-Compression-App/releases/tag/1.0.3v
 
 Squeeze helps reduce file sizes directly on your computer without uploading your files anywhere
 
